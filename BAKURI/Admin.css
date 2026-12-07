@@ -1,0 +1,502 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #3d0c22;
+}
+
+.page1 {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+@keyframes headerFade {
+    from {
+        opacity: 0;
+        transform: translateY(-14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    width: 100%;
+    background-color: #3d0c22;
+    padding: 22px 60px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    animation: headerFade 0.7s ease;
+}
+
+.header .bakuri1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 21px;
+    font-family: Georgia, serif;
+    letter-spacing: 0.5px;
+    transition: color 0.35s ease, letter-spacing 0.35s ease;
+}
+
+.logo:hover {
+    color: #e8d5b7;
+    letter-spacing: 1px;
+}
+
+.header .nivti1 {
+    display: flex;
+    gap: 28px;
+}
+
+.header .nivti1 a {
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.header .nivti1 a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: #e8d5b7;
+    transition: width 0.35s ease;
+}
+
+.header .nivti1 a:hover {
+    color: #e8d5b7;
+}
+
+.header .nivti1 a:hover::after {
+    width: 100%;
+}
+
+.knopka1 {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 0.6px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    transition: color 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+}
+
+.knopka1:hover {
+    color: #e8d5b7;
+    border-bottom-color: #e8d5b7;
+    transform: translateX(4px);
+}
+
+.boxer1 {
+    width: 100%;
+    padding: 70px 60px 95px 60px;
+}
+
+.box1 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.box2 {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.divka1 h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-weight: normal;
+    line-height: 1.08;
+    margin-bottom: 20px;
+}
+
+.monitor1 {
+    font-size: 15px;
+    line-height: 1.55;
+    max-width: 450px;
+    color: #5a3847;
+    margin-bottom: 40px;
+}
+
+.divka2 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(61, 12, 34, 0.16);
+}
+
+.divka2 h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 6px;
+}
+
+.divka2 p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5a3847;
+}
+
+.card2 {
+    background-color: #f3f1ed;
+    padding: 44px;
+    border: 1px solid rgba(61, 12, 34, 0.12);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover {
+    border-color: #3d0c22;
+    box-shadow: 0 12px 28px rgba(61, 12, 34, 0.08);
+}
+
+.box3 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.divka3 {
+    display: flex;
+    flex-direction: column;
+}
+
+.divka3 label {
+    font-size: 12px;
+    color: #5a3847;
+    margin-bottom: 8px;
+}
+
+.divka3 input,
+.divka3 textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #9d8b93;
+    background-color: transparent;
+    padding: 8px 0;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #3d0c22;
+    outline: none;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+}
+
+.divka3 input:focus,
+.divka3 textarea:focus {
+    border-bottom-color: #3d0c22;
+}
+
+.knopka2 {
+    width: 100%;
+    background-color: #3d0c22;
+    color: #ffffff;
+    border: none;
+    padding: 15px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background-color 0.3s ease, transform 0.25s ease;
+}
+
+.knopka2:hover {
+    background-color: #5c1434;
+    transform: translateY(-2px);
+}
+
+.footer {
+    width: 100%;
+    background-color: #3d0c22;
+    color: #ffffff;
+    padding: 60px 60px 40px 60px;
+}
+
+.footer .bakuri1 {
+    max-width: 1200px;
+    margin: 0 auto 100px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer .skami1 p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer .nivti1,
+.footer .burger1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer .nivti1 a,
+.footer .burger1 a {
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 1px solid #ffffff;
+    width: fit-content;
+    padding-bottom: 2px;
+    font-size: 15px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.footer .nivti1 a:hover,
+.footer .burger1 a:hover {
+    color: #e8d5b7;
+    border-color: #e8d5b7;
+}
+
+.footer .box2 {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.logo-big {
+    font-family: Georgia, serif;
+    font-size: 76px;
+    line-height: 1;
+}
+
+.copy {
+    font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+    .header,
+    .boxer1,
+    .footer {
+        padding-left: 36px;
+        padding-right: 36px;
+    }
+
+    .box2 {
+        gap: 40px;
+    }
+
+    .divka1 h1 {
+        font-size: 48px;
+    }
+
+    .logo-big {
+        font-size: 58px;
+    }
+}
+
+@media (max-width: 900px) {
+    .header .bakuri1 {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .header .nivti1 {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .boxer1 {
+        padding-top: 50px;
+        padding-bottom: 70px;
+    }
+
+    .box2 {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .divka1 h1 {
+        font-size: 40px;
+    }
+
+    .card2 {
+        padding: 32px;
+    }
+
+    .footer .bakuri1 {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-bottom: 60px;
+    }
+
+    .footer .box2 {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logo-big {
+        font-size: 46px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header,
+    .boxer1,
+    .footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .header {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .header .bakuri1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .header .nivti1 {
+        gap: 12px;
+    }
+
+    .header .nivti1 a {
+        font-size: 11px;
+    }
+
+    .divka1 h1 {
+        font-size: 32px;
+    }
+
+    .monitor1 {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .card2 {
+        padding: 24px 18px;
+    }
+
+    .logo-big {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 360px) {
+    .header,
+    .boxer1,
+    .footer {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .header .nivti1 {
+        gap: 10px;
+    }
+
+    .header .nivti1 a {
+        font-size: 10px;
+    }
+
+    .divka1 h1 {
+        font-size: 26px;
+    }
+
+    .card2 {
+        padding: 20px 14px;
+    }
+
+    .logo-big {
+        font-size: 26px;
+    }
+
+    .copy {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 300px) {
+    .header,
+    .boxer1,
+    .footer {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .header .nivti1 {
+        gap: 8px;
+    }
+
+    .header .nivti1 a {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .knopka1,
+    .knopka2 {
+        font-size: 12px;
+    }
+
+    .boxer1 {
+        padding-top: 34px;
+        padding-bottom: 45px;
+    }
+
+    .divka1 h1 {
+        font-size: 22px;
+    }
+
+    .monitor1,
+    .divka2 p {
+        font-size: 13px;
+    }
+
+    .divka2 h3 {
+        font-size: 17px;
+    }
+
+    .card2 {
+        padding: 16px 12px;
+    }
+
+    .divka3 input,
+    .divka3 textarea {
+        font-size: 13px;
+    }
+
+    .logo-big {
+        font-size: 21px;
+        word-break: break-word;
+    }
+
+    .copy {
+        font-size: 10px;
+    }
+}
